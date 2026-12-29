@@ -874,7 +874,7 @@
         teamAOffset: 0,
         teamBOffset: 0,
         adminPassHash: '7c433ab006ab63e05d3ad2c6407e1a5933bdfa9dbd79f2b802e4b6119152a456',
-        cloudSyncUrl: 'https://funoon-2027-default-rtdb.firebaseio.com/funoon2027_live.json',
+        cloudSyncUrl: 'https://funoon-2027-9a292-default-rtdb.firebaseio.com/funoon2027_live.json',
         showAnnouncement: true,
         announcement: '2027 ഫുനൂൻ കലാസാഹിത്യ മത്സരത്തിൽ സുമറദ് വിജയിച്ചിരിക്കുന്നു. ടീമിന് എല്ലാവിധ അഭിനന്ദനങ്ങളും!',
         programs: [
@@ -1032,7 +1032,7 @@
             if (parsed && Array.isArray(parsed.results) && Array.isArray(parsed.programs)) {
               parsed.results = parsed.results.map(normalizeResult);
               const merged = Object.assign({}, DEFAULT_STATE, parsed);
-              if (!merged.cloudSyncUrl) merged.cloudSyncUrl = 'https://funoon-2027-default-rtdb.firebaseio.com/funoon2027_live.json';
+              if (!merged.cloudSyncUrl) merged.cloudSyncUrl = 'https://funoon-2027-9a292-default-rtdb.firebaseio.com/funoon2027_live.json';
               return merged;
             }
           }
@@ -1064,7 +1064,7 @@
           if (remote && Array.isArray(remote.results) && Array.isArray(remote.programs)) {
             remote.results = remote.results.map(normalizeResult);
             state = Object.assign({}, DEFAULT_STATE, remote);
-            if (!state.cloudSyncUrl) state.cloudSyncUrl = 'https://funoon-2027-default-rtdb.firebaseio.com/funoon2027_live.json';
+            if (!state.cloudSyncUrl) state.cloudSyncUrl = 'https://funoon-2027-9a292-default-rtdb.firebaseio.com/funoon2027_live.json';
             try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
             renderAll();
           }
